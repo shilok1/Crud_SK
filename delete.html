@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+     body{
+  padding: 0;
+  margin: 0;
+  font-family: Arial;
+}
+
+.top{
+  font-size: 35px;
+  font-weight: 700;
+  color: white;
+  background-color: rgb(6, 124, 105);
+  padding: 8px 0px;
+}
+
+.nav{
+  background-color: black;
+  padding: 8px 0px;
+}
+
+.anc{
+  color: rgb(235, 233, 233);
+  text-decoration: none;
+  font-weight: 550;
+  font-size: 13px;
+  margin-left:15px ;
+
+}
+
+#all{
+  margin: 23px 0px 5px 22px;
+}
+
+#tab {
+  background-color: rgba(128, 128, 128, 0.121);
+  border-radius: 7px;
+  width: 50%;
+  padding: 30px;
+  margin-top: 30px;
+  font-weight: 550;
+}
+
+#tab td {
+  padding: 10px 0;
+}
+
+form {
+  padding: 0;
+}
+
+label {
+  display: inline-block;
+  width: 150px;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+#but, #update {
+  padding: 8px 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-left: 175px;
+  margin-top: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+  </style>
+</head>
+<body>
+   <div class="top" align="center"><i>CRUD</i></div>
+
+  <div class="nav">
+    <a href="index.html" class="anc">HOME</a>
+    <a href="add.html" class="anc">ADD</a>
+    <a href="Edit.html" class="anc">UPDATE</a>
+    <a href="delete.html" class="anc">DELETE</a>
+
+  </div>
+
+
+  <h2 id="all">Delete Record</h2>
+
+  <form action="">
+
+  <table id="tab" align="center" >
+
+
+    <tr>
+      <td>
+        <label for="id">id</label>
+        <input type="text" name="" id="id">
+      </td>
+    </tr>
+      
+      <tr>
+        <td>  <button id="but">DELETE</button></td>
+      </tr>
+
+
+
+</body>
+</html>
